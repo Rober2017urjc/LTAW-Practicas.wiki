@@ -4,7 +4,6 @@ Por hacer:
 ![](https://github.com/Rober2017urjc/LTAW-Practicas/raw/main/P0/bienvenida-perrito.gif)
 
 * Índice de contenido
-[Portada](Portada:)
   * [Portada](https://github.com/Rober2017urjc/LTAW-Practicas/wiki/Home/)
   * [CV.](https://github.com/Rober2017urjc/LTAW-Practicas/wiki/Home/)
   * [Datos personales](https://github.com/Rober2017urjc/LTAW-Practicas/wiki/Home/)
