@@ -1,4 +1,4 @@
-* Índice de contenido
+* Índice.
   * [Portada](#Portada)
   * [CV](#CV)
   * [Datos personales](#Datos-Personales)
