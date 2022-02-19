@@ -7,7 +7,7 @@
   * [Licencia](#Licencia)
 
 ### Portada
-* ![](https://github.com/Rober2017urjc/LTAW-Practicas/raw/main/P0/bienvenida-perrito.gif)
+![](https://github.com/Rober2017urjc/LTAW-Practicas/raw/main/P0/bienvenida-perrito.gif)
 
 ### CV 
 * ESO (2010-2015)
