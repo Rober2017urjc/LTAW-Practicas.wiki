@@ -7,7 +7,7 @@
   * [Licencia](#Licencia)
 
 ### Portada
-![](https://github.com/Rober2017urjc/LTAW-Practicas/raw/main/P0/bienvenida-perrito.gif)
+* ![](https://github.com/Rober2017urjc/LTAW-Practicas/raw/main/P0/bienvenida-perrito.gif)
 
 ### CV 
 * ESO (2010-2015)
@@ -30,3 +30,4 @@
 * Enlace a mi canal de youtube: [RoberYou](https://www.youtube.com/channel/UC_X1sBLZy-3lTd9Q411TcIg)
 
 ### Licencia
+* https://github.com/Rober2017urjc/LTAW-Practicas/raw/main/P0/licencia.png
